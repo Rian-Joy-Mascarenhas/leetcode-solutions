@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1084-sales-analysis-iii](https://github.com/Rian-Joy-Mascarenhas/leetcode-solutions/tree/master/1084-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Rian-Joy-Mascarenhas/leetcode-solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/Rian-Joy-Mascarenhas/leetcode-solutions/tree/master/1148-article-views-i) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/Rian-Joy-Mascarenhas/leetcode-solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
 ## String
 |  |
 | ------- |
